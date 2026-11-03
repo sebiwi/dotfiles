@@ -48,6 +48,7 @@
           - docker
           - firefox@developer-edition
           - font-jetbrains-mono-nerd-font
+          - google-chrome
           - hiddenbar
           - keymapp
           - nikitabobko/tap/aerospace
