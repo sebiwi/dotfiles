@@ -1,0 +1,7 @@
+#!/bin/sh
+# git textconv driver for sops files: show the decrypted file when AWS
+# credentials work, and the encrypted file when they do not, so that git
+# diff/log/show never fail on a sops file.
+# AWS_EC2_METADATA_DISABLED stops the slow EC2 metadata lookup when no
+# credentials are set.
+AWS_EC2_METADATA_DISABLED=true sops -d "$1" 2>/dev/null || cat "$1"

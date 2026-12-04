@@ -29,10 +29,10 @@
     hunk-header-line-number-style = "#067a00"
 
 [diff "sops"]
-    textconv = "sops -d"
+    textconv = "$HOME/stuff/dotfiles/git/sops-textconv"
 
 [diff "sopsdiffer"]
-    textconv = "sops -d"
+    textconv = "$HOME/stuff/dotfiles/git/sops-textconv"
 
 [include]
     path = .gitconfig.user
@@ -45,7 +45,7 @@
 
 [commit]
 	gpgsign = true
-	verbose = true
+	verbose = false
 
 [tag]
 	gpgsign = true
